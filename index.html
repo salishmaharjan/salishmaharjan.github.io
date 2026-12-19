@@ -14,7 +14,7 @@
   <meta property="og:description" content="Salish Maharjan, power systems engineer. EMT modeling and interconnection studies for data centers, large loads, and inverter-based resources; microgrids and grid resilience.">
   <meta property="og:url" content="https://salishmaharjan.github.io/">
   <meta name="twitter:card" content="summary">
-  <link rel="stylesheet" href="site.css?v=20261204">
+  <link rel="stylesheet" href="site.css?v=20261219-sticky">
   <script type="application/ld+json">
 {
     "@context": "https://schema.org",
@@ -69,7 +69,13 @@
       <a class="brand" href="index.html">SM / POWER SYSTEMS</a>
       <span class="brand-name">Salish<br>Maharjan</span>
       <span class="brand-role">Power systems engineer<br>Minnesota, USA</span>
-      <p class="nav-label">Pages</p>
+      <div class="nav-heading">
+        <p class="nav-label">Pages</p>
+        <button class="theme-toggle" type="button" role="switch" data-theme-toggle aria-checked="false">
+          <span class="theme-switch-track" aria-hidden="true"><span class="theme-switch-thumb"></span></span>
+          <span class="theme-label">Dark mode</span>
+        </button>
+      </div>
       <nav class="page-nav" aria-label="Main navigation">
         <a href="index.html" aria-current="page">Home</a>
         <a href="selected-works.html">Selected Works</a>
@@ -80,11 +86,14 @@
     </aside>
     <main class="main-panel" id="content">
       <article class="page-content">
-        <header class="page-header">
-          <div class="eyebrow">Power systems engineer</div>
-          <h1>Salish Maharjan</h1>
-          <p class="lede"><strong>Building resilient, reliable power systems.</strong> Power systems engineer (Ph.D., P.E., IEEE Senior Member) with 13 years of experience in power system modeling, interconnection studies, stability analysis, and grid planning.</p>
-        </header>
+        <div class="home-intro">
+          <header class="page-header">
+            <div class="eyebrow">Power systems engineer</div>
+            <h1>Salish Maharjan</h1>
+            <p class="lede"><strong>Building resilient, reliable power systems.</strong> Power systems engineer (Ph.D., P.E., IEEE Senior Member) with 13 years of experience in power system modeling, interconnection studies, stability analysis, and grid planning.</p>
+          </header>
+          <figure class="home-headshot"><img src="assets/images/salish-maharjan.jpg" alt="Portrait of Salish Maharjan" width="768" height="1024"></figure>
+        </div>
         <section class="stat-strip" aria-label="Career highlights">
           <div><strong>13</strong><span>Years in power systems</span></div>
           <div><strong>$18M</strong><span>Competitive DOE awards contributed to</span></div>
@@ -101,7 +110,7 @@
               <h2 id="education-heading">Education &amp; awards</h2>
               <ul class="fact-list">
                 <li><strong>Ph.D., Electrical and Computer Engineering</strong><span>National University of Singapore · 2015–2020</span></li>
-                <li><strong>M.Sc., Electrical Power Engineering</strong><span>Masdar Institute / MIT · 2013–2015</span></li>
+                <li><strong>M.Sc., Electrical Power Engineering</strong><span>Masdar Institute / Massachusetts Institute of Technology · 2013–2015</span></li>
                 <li><strong>B.E., Electrical Engineering</strong><span>Tribhuvan University · 2005–2010</span></li>
                 <li><strong>IEEE PESGM Best Paper Awards</strong><span>2023, 2025, and 2026</span></li>
                 <li><strong>Singa Award</strong><span>National University of Singapore doctoral studies</span></li>
@@ -126,5 +135,6 @@
       </article>
     </main>
   </div>
+  <script src="theme.js?v=20261219-switch" defer></script>
 </body>
 </html>

@@ -1,0 +1,1084 @@
+[
+  {
+    "id": "journal-2026-data-centers-and-large-loads-in-power-systems-a-comprehens-1",
+    "category": "journal",
+    "categoryLabel": "Journals",
+    "year": 2026,
+    "title": "Data centers and large loads in power systems: A comprehensive review of modeling, applications, and industry practices",
+    "authors": "A. Javadi, H. Padullaparti, R. Roychowdhury, S. Maharjan, Z. Wang, K. Sreenivasachar, and X. Wu",
+    "venue": "MDPI",
+    "topic": "large-loads",
+    "topicLabel": "Large loads & data centers",
+    "award": null,
+    "links": [],
+    "citation": "A. Javadi, H. Padullaparti, R. Roychowdhury, S. Maharjan, Z. Wang, K. Sreenivasachar, and X. Wu · MDPI",
+    "bibtex": "@article{journal2026datacentersandlargeloadsinpowersystemsacomprehens1,\n  title = {Data centers and large loads in power systems: A comprehensive review of modeling, applications, and industry practices},\n  author = {A. Javadi, H. Padullaparti, R. Roychowdhury, S. Maharjan, Z. Wang, K. Sreenivasachar, and X. Wu},\n  year = {2026},\n  howpublished = {MDPI}\n}\n",
+    "bibtexSource": "minimal"
+  },
+  {
+    "id": "journal-2026-simulation-in-the-loop-black-box-restoration-using-adaptiv-2",
+    "category": "journal",
+    "categoryLabel": "Journals",
+    "year": 2026,
+    "title": "Simulation-in-the-Loop Black-Box Restoration Using Adaptive Feeder Participation and Direct Search",
+    "authors": "J. Zheng, W. Shi, S. Maharjan, R. Roychowdhury, and Z. Wang",
+    "venue": "IEEE Transactions on Power Systems",
+    "topic": "restoration",
+    "topicLabel": "Black start & microgrids",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper / PDF access",
+        "url": "https://doi.org/10.1109/tpwrs.2026.3733885"
+      }
+    ],
+    "citation": "J. Zheng, W. Shi, S. Maharjan, R. Roychowdhury, and Z. Wang · IEEE Transactions on Power Systems",
+    "bibtex": "@article{Zheng_2026, title={Simulation-in-the-Loop Black-Box Restoration Using Adaptive Feeder Participation and Direct Search}, ISSN={1558-0679}, url={http://dx.doi.org/10.1109/tpwrs.2026.3733885}, DOI={10.1109/tpwrs.2026.3733885}, journal={IEEE Transactions on Power Systems}, publisher={Institute of Electrical and Electronics Engineers (IEEE)}, author={Zheng, Junyuan and Shi, Wenlong and Maharjan, Salish and Roychowdhury, Rajarshi and Wang, Zhaoyu}, year={2026}, pages={1–4} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "journal-2026-model-predictive-black-start-for-dynamic-formation-of-der-3",
+    "category": "journal",
+    "categoryLabel": "Journals",
+    "year": 2026,
+    "title": "Model Predictive Black Start for Dynamic Formation of DER-Led Microgrids with Inrush Current Impacts",
+    "authors": "C. Bai, S. Maharjan, and Z. Wang",
+    "venue": "IEEE Transactions on Smart Grid",
+    "topic": "restoration",
+    "topicLabel": "Black start & microgrids",
+    "award": null,
+    "links": [
+      {
+        "label": "View journal paper",
+        "url": "https://doi.org/10.1109/tsg.2026.3698085"
+      }
+    ],
+    "citation": "C. Bai, S. Maharjan, and Z. Wang · IEEE Transactions on Smart Grid",
+    "bibtex": "@article{Bai_2026, title={Model Predictive Black Start for Dynamic Formation of DER-Led Microgrids With Inrush Current Impacts}, volume={17}, ISSN={1949-3053}, url={http://dx.doi.org/10.1109/tsg.2026.3698085}, DOI={10.1109/tsg.2026.3698085}, number={6}, journal={IEEE Transactions on Smart Grid}, publisher={Institute of Electrical and Electronics Engineers (IEEE)}, author={Bai, Cong and Maharjan, Salish and Wang, Zhaoyu}, year={2026}, month=Nov, pages={5132–5146} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "journal-2026-data-driven-quantification-and-visualization-of-resilience-4",
+    "category": "journal",
+    "categoryLabel": "Journals",
+    "year": 2026,
+    "title": "Data-driven quantification and visualization of resilience metrics of power distribution systems",
+    "authors": "D. Wang, S. Maharjan, et al.",
+    "venue": "Scientific Reports",
+    "topic": "resilience",
+    "topicLabel": "Resilience & planning",
+    "award": null,
+    "links": [
+      {
+        "label": "View journal paper",
+        "url": "https://doi.org/10.1038/s41598-026-37040-w"
+      }
+    ],
+    "citation": "D. Wang, S. Maharjan, et al. · Scientific Reports",
+    "bibtex": "@article{Wang_2026, title={Data-driven quantification and visualization of resilience metrics of power distribution systems}, volume={16}, ISSN={2045-2322}, url={http://dx.doi.org/10.1038/s41598-026-37040-w}, DOI={10.1038/s41598-026-37040-w}, number={1}, journal={Scientific Reports}, publisher={Springer Science and Business Media LLC}, author={Wang, Dingwei and Maharjan, Salish and Zheng, Junyuan and Liu, Liming and Wang, Zhaoyu}, year={2026}, month=Jan }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "journal-2026-grid-edge-intelligence-assisted-model-predictive-framework-5",
+    "category": "journal",
+    "categoryLabel": "Journals",
+    "year": 2026,
+    "title": "Grid Edge Intelligence-Assisted Model Predictive Framework for Black Start of Distribution Systems With Inverter-Based Resources",
+    "authors": "J. Zheng, S. Maharjan, and Z. Wang",
+    "venue": "IEEE Transactions on Smart Grid",
+    "topic": "restoration",
+    "topicLabel": "Black start & microgrids",
+    "award": null,
+    "links": [
+      {
+        "label": "View journal paper",
+        "url": "https://doi.org/10.1109/tsg.2026.3652515"
+      },
+      {
+        "label": "Accepted manuscript PDF",
+        "url": "https://ieeexplore.ieee.org/ielam/5165411/11493583/11343880-aam.pdf"
+      }
+    ],
+    "citation": "J. Zheng, S. Maharjan, and Z. Wang · IEEE Transactions on Smart Grid",
+    "bibtex": "@article{Zheng_2026, title={Grid Edge Intelligence-Assisted Model Predictive Framework for Black Start of Distribution Systems With Inverter-Based Resources}, volume={17}, ISSN={1949-3061}, url={http://dx.doi.org/10.1109/tsg.2026.3652515}, DOI={10.1109/tsg.2026.3652515}, number={3}, journal={IEEE Transactions on Smart Grid}, publisher={Institute of Electrical and Electronics Engineers (IEEE)}, author={Zheng, Junyuan and Maharjan, Salish and Wang, Zhaoyu}, year={2026}, month=May, pages={1863–1874} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "journal-2025-stochastic-black-start-resource-allocation-to-enable-dynam-6",
+    "category": "journal",
+    "categoryLabel": "Journals",
+    "year": 2025,
+    "title": "Stochastic Black Start Resource Allocation to Enable Dynamic Formation of Networked Microgrids and DER-Aided Restoration",
+    "authors": "C. Bai, S. Maharjan, H. Wang, and Z. Wang",
+    "venue": "IEEE Transactions on Power Systems",
+    "topic": "restoration",
+    "topicLabel": "Black start & microgrids",
+    "award": null,
+    "links": [
+      {
+        "label": "View journal paper",
+        "url": "https://doi.org/10.1109/tpwrs.2025.3611389"
+      }
+    ],
+    "citation": "C. Bai, S. Maharjan, H. Wang, and Z. Wang · IEEE Transactions on Power Systems",
+    "bibtex": "@article{Bai_2026, title={Stochastic Black Start Resource Allocation to Enable Dynamic Formation of Networked Microgrids and DER-Aided Restoration}, volume={41}, ISSN={1558-0679}, url={http://dx.doi.org/10.1109/tpwrs.2025.3611389}, DOI={10.1109/tpwrs.2025.3611389}, number={2}, journal={IEEE Transactions on Power Systems}, publisher={Institute of Electrical and Electronics Engineers (IEEE)}, author={Bai, Cong and Maharjan, Salish and Wang, Han and Wang, Zhaoyu}, year={2026}, month=Mar, pages={1348–1361} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "journal-2025-remote-islanded-microgrid-a-feasible-and-economical-soluti-7",
+    "category": "journal",
+    "categoryLabel": "Journals",
+    "year": 2025,
+    "title": "Remote Islanded Microgrid: A feasible and economical solution for providing resilience and reliability to power systems in rural areas",
+    "authors": "Y. Li, Z. Wang, and S. Maharjan",
+    "venue": "IEEE Electrification Magazine",
+    "topic": "resilience",
+    "topicLabel": "Resilience & planning",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper / PDF access",
+        "url": "https://doi.org/10.1109/mele.2025.3558679"
+      }
+    ],
+    "citation": "Y. Li, Z. Wang, and S. Maharjan · IEEE Electrification Magazine",
+    "bibtex": "@article{Li_2025, title={Remote Islanded Microgrid: A feasible and economical solution for providing resilience and reliability to power systems in rural areas}, volume={13}, ISSN={2325-5889}, url={http://dx.doi.org/10.1109/mele.2025.3558679}, DOI={10.1109/mele.2025.3558679}, number={2}, journal={IEEE Electrification Magazine}, publisher={Institute of Electrical and Electronics Engineers (IEEE)}, author={Li, Yunyi and Wang, Zhaoyu and Li, Hongyi and Maharjan, Salish and Kudart, Kevin and David, Nicholas and Ivener, Dolf and Kimber, Anne}, year={2025}, month=June, pages={16–25} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "journal-2025-distribution-system-blackstart-and-restoration-using-ders-8",
+    "category": "journal",
+    "categoryLabel": "Journals",
+    "year": 2025,
+    "title": "Distribution System Blackstart and Restoration Using DERs and Dynamically Formed Microgrids",
+    "authors": "S. Maharjan, C. Bai, H. Wang, Y. Yao, F. Ding, and Z. Wang",
+    "venue": "IEEE Transactions on Smart Grid",
+    "topic": "restoration",
+    "topicLabel": "Black start & microgrids",
+    "award": null,
+    "links": [
+      {
+        "label": "View journal paper",
+        "url": "https://doi.org/10.1109/tsg.2025.3536847"
+      },
+      {
+        "label": "Accepted manuscript PDF",
+        "url": "https://ieeexplore.ieee.org/ielam/5165411/10974423/10858306-aam.pdf"
+      }
+    ],
+    "citation": "S. Maharjan, C. Bai, H. Wang, Y. Yao, F. Ding, and Z. Wang · IEEE Transactions on Smart Grid",
+    "bibtex": "@article{Maharjan_2025, title={Distribution System Blackstart and Restoration Using DERs and Dynamically Formed Microgrids}, volume={16}, ISSN={1949-3061}, url={http://dx.doi.org/10.1109/tsg.2025.3536847}, DOI={10.1109/tsg.2025.3536847}, number={3}, journal={IEEE Transactions on Smart Grid}, publisher={Institute of Electrical and Electronics Engineers (IEEE)}, author={Maharjan, Salish and Bai, Cong and Wang, Han and Yao, Yiyun and Ding, Fei and Wang, Zhaoyu}, year={2025}, month=May, pages={2100–2114} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "journal-2024-generalized-analytical-estimation-of-sensitivity-matrices-9",
+    "category": "journal",
+    "categoryLabel": "Journals",
+    "year": 2024,
+    "title": "Generalized Analytical Estimation of Sensitivity Matrices in Unbalanced Distribution Networks",
+    "authors": "S. Maharjan, R. Cheng, and Z. Wang",
+    "venue": "IEEE Transactions on Power Systems",
+    "topic": "voltage",
+    "topicLabel": "Voltage control & sensitivity",
+    "award": null,
+    "links": [
+      {
+        "label": "View journal paper",
+        "url": "https://doi.org/10.1109/tpwrs.2024.3369615"
+      },
+      {
+        "label": "Repository PDF",
+        "url": "https://www.osti.gov/servlets/purl/2480252"
+      }
+    ],
+    "citation": "S. Maharjan, R. Cheng, and Z. Wang · IEEE Transactions on Power Systems",
+    "bibtex": "@article{Maharjan_2024, title={Generalized Analytical Estimation of Sensitivity Matrices in Unbalanced Distribution Networks}, volume={39}, ISSN={1558-0679}, url={http://dx.doi.org/10.1109/tpwrs.2024.3369615}, DOI={10.1109/tpwrs.2024.3369615}, number={6}, journal={IEEE Transactions on Power Systems}, publisher={Institute of Electrical and Electronics Engineers (IEEE)}, author={Maharjan, Salish and Cheng, Rui and Wang, Zhaoyu}, year={2024}, month=Nov, pages={6807–6818} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "journal-2023-rules-integrated-model-predictive-control-of-office-space-10",
+    "category": "journal",
+    "categoryLabel": "Journals",
+    "year": 2023,
+    "title": "Rules-integrated model predictive control of office space for optimal electricity prosumption",
+    "authors": "S. Maharjan, A. Trivedi, and D. Srinivasan",
+    "venue": "Sustainable Energy, Grids and Networks",
+    "topic": "other",
+    "topicLabel": "Buildings, PMUs & more",
+    "award": null,
+    "links": [
+      {
+        "label": "View journal paper",
+        "url": "https://doi.org/10.1016/j.segan.2022.100981"
+      }
+    ],
+    "citation": "S. Maharjan, A. Trivedi, and D. Srinivasan · Sustainable Energy, Grids and Networks",
+    "bibtex": "@article{Maharjan_2023, title={Rules-integrated model predictive control of office space for optimal electricity prosumption}, volume={33}, ISSN={2352-4677}, url={http://dx.doi.org/10.1016/j.segan.2022.100981}, DOI={10.1016/j.segan.2022.100981}, journal={Sustainable Energy, Grids and Networks}, publisher={Elsevier BV}, author={Maharjan, Salish and Trivedi, Anupam and Srinivasan, Dipti}, year={2023}, month=Mar, pages={100981} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "journal-2023-economic-analysis-of-annual-load-loss-due-to-voltage-sags-11",
+    "category": "journal",
+    "categoryLabel": "Journals",
+    "year": 2023,
+    "title": "Economic analysis of annual load loss due to voltage sags in industrial distribution networks with distributed PVs",
+    "authors": "R. Bhujade, S. Maharjan, A. M. Khambadkone, and D. Srinivasan",
+    "venue": "Solar Energy",
+    "topic": "pv",
+    "topicLabel": "Solar PV & stability",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper / PDF access",
+        "url": "https://doi.org/10.1016/j.solener.2023.01.041"
+      }
+    ],
+    "citation": "R. Bhujade, S. Maharjan, A. M. Khambadkone, and D. Srinivasan · Solar Energy",
+    "bibtex": "@article{Bhujade_2023, title={Economic analysis of annual load loss due to voltage sags in industrial distribution networks with distributed PVs}, volume={252}, ISSN={0038-092X}, url={http://dx.doi.org/10.1016/j.solener.2023.01.041}, DOI={10.1016/j.solener.2023.01.041}, journal={Solar Energy}, publisher={Elsevier BV}, author={Bhujade, Rahul and Maharjan, Salish and Khambadkone, Ashwin M. and Srinivasan, Dipti}, year={2023}, month=Mar, pages={363–372} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "journal-2022-ramp-rate-limiting-strategies-to-alleviate-the-impact-of-p-12",
+    "category": "journal",
+    "categoryLabel": "Journals",
+    "year": 2022,
+    "title": "Ramp-rate limiting strategies to alleviate the impact of PV power ramping on voltage fluctuations using energy storage systems",
+    "authors": "D. S. Kumar, S. Maharjan, and D. Srinivasan",
+    "venue": "Solar Energy",
+    "topic": "pv",
+    "topicLabel": "Solar PV & stability",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper / PDF access",
+        "url": "https://doi.org/10.1016/j.solener.2022.01.059"
+      }
+    ],
+    "citation": "D. S. Kumar, S. Maharjan, and D. Srinivasan · Solar Energy",
+    "bibtex": "@article{Kumar_2022, title={Ramp-rate limiting strategies to alleviate the impact of PV power ramping on voltage fluctuations using energy storage systems}, volume={234}, ISSN={0038-092X}, url={http://dx.doi.org/10.1016/j.solener.2022.01.059}, DOI={10.1016/j.solener.2022.01.059}, journal={Solar Energy}, publisher={Elsevier BV}, author={Kumar, Dhivya Sampath and Maharjan, Salish and Albert and Srinivasan, Dipti}, year={2022}, month=Mar, pages={377–386} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "journal-2022-automatic-self-adaptive-local-voltage-control-under-limite-13",
+    "category": "journal",
+    "categoryLabel": "Journals",
+    "year": 2022,
+    "title": "Automatic Self-Adaptive Local Voltage Control Under Limited Reactive Power",
+    "authors": "R. Cheng, N. Shi, S. Maharjan, and Z. Wang",
+    "venue": "IEEE Transactions on Smart Grid",
+    "topic": "voltage",
+    "topicLabel": "Voltage control & sensitivity",
+    "award": null,
+    "links": [
+      {
+        "label": "View journal paper",
+        "url": "https://doi.org/10.1109/tsg.2022.3224463"
+      }
+    ],
+    "citation": "R. Cheng, N. Shi, S. Maharjan, and Z. Wang · IEEE Transactions on Smart Grid",
+    "bibtex": "@article{Cheng_2023, title={Automatic Self-Adaptive Local Voltage Control Under Limited Reactive Power}, volume={14}, ISSN={1949-3061}, url={http://dx.doi.org/10.1109/tsg.2022.3224463}, DOI={10.1109/tsg.2022.3224463}, number={4}, journal={IEEE Transactions on Smart Grid}, publisher={Institute of Electrical and Electronics Engineers (IEEE)}, author={Cheng, Rui and Shi, Naihao and Maharjan, Salish and Wang, Zhaoyu}, year={2023}, month=July, pages={2851–2862} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "journal-2021-robust-constrained-model-predictive-voltage-control-in-act-14",
+    "category": "journal",
+    "categoryLabel": "Journals",
+    "year": 2021,
+    "title": "Robust Constrained Model Predictive Voltage Control in Active Distribution Networks",
+    "authors": "S. Maharjan, A. M. Khambadkone, and J. C.-H. Peng",
+    "venue": "IEEE Transactions on Sustainable Energy",
+    "topic": "voltage",
+    "topicLabel": "Voltage control & sensitivity",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper / PDF access",
+        "url": "https://doi.org/10.1109/tste.2020.3001115"
+      }
+    ],
+    "citation": "S. Maharjan, A. M. Khambadkone, and J. C.-H. Peng · IEEE Transactions on Sustainable Energy",
+    "bibtex": "@article{Maharjan_2021, title={Robust Constrained Model Predictive Voltage Control in Active Distribution Networks}, volume={12}, ISSN={1949-3037}, url={http://dx.doi.org/10.1109/tste.2020.3001115}, DOI={10.1109/tste.2020.3001115}, number={1}, journal={IEEE Transactions on Sustainable Energy}, publisher={Institute of Electrical and Electronics Engineers (IEEE)}, author={Maharjan, Salish and Khambadkone, Ashwin M. and Peng, Jimmy Chih-Hsien}, year={2021}, month=Jan, pages={400–411} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "journal-2021-estimation-of-solar-energy-using-different-empirical-model-15",
+    "category": "journal",
+    "categoryLabel": "Journals",
+    "year": 2021,
+    "title": "Estimation of Solar Energy Using Different Empirical Models at Mid Hill, Nepal",
+    "authors": "U. Joshi, P. M. Shrestha, S. Maharjan, et al.",
+    "venue": "Journal of Nepal Physical Society",
+    "topic": "pv",
+    "topicLabel": "Solar PV & stability",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper",
+        "url": "https://doi.org/10.3126/jnphyssoc.v7i2.38621"
+      }
+    ],
+    "citation": "U. Joshi, P. M. Shrestha, S. Maharjan, et al. · Journal of Nepal Physical Society",
+    "bibtex": "@article{Joshi_2021, title={Estimation of Solar Energy Using Different Empirical Models at Mid Hill, Nepal}, volume={7}, ISSN={2392-473X}, url={http://dx.doi.org/10.3126/jnphyssoc.v7i2.38621}, DOI={10.3126/jnphyssoc.v7i2.38621}, number={2}, journal={Journal of Nepal Physical Society}, publisher={Nepal Journals Online (JOL)}, author={Joshi, U. and Shrestha, P. M. and Maharjan, S. and Maharjan, B. and Chapagain, N. P. and Karki, I. B. and Poudyal, K. N.}, year={2021}, month=Aug, pages={42–48} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "journal-2020-enhanced-z-bus-method-for-analytical-computation-of-voltag-16",
+    "category": "journal",
+    "categoryLabel": "Journals",
+    "year": 2020,
+    "title": "Enhanced Z-bus method for analytical computation of voltage sensitivities in distribution networks",
+    "authors": "S. Maharjan, A. M. Khambadkone, and J. C.-H. Peng",
+    "venue": "IET Generation, Transmission & Distribution",
+    "topic": "voltage",
+    "topicLabel": "Voltage control & sensitivity",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper / PDF access",
+        "url": "https://doi.org/10.1049/iet-gtd.2019.1602"
+      }
+    ],
+    "citation": "S. Maharjan, A. M. Khambadkone, and J. C.-H. Peng · IET Generation, Transmission & Distribution",
+    "bibtex": "@article{Maharjan_2020, title={Enhanced Z‐bus method for analytical computation of voltage sensitivities in distribution networks}, volume={14}, ISSN={1751-8695}, url={http://dx.doi.org/10.1049/iet-gtd.2019.1602}, DOI={10.1049/iet-gtd.2019.1602}, number={16}, journal={IET Generation, Transmission &amp; Distribution}, publisher={Institution of Engineering and Technology (IET)}, author={Maharjan, Salish and Khambadkone, Ashwin M. and Peng, Jimmy C.‐H.}, year={2020}, month=June, pages={3187–3197} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "journal-2020-enhancing-the-voltage-stability-of-distribution-network-du-17",
+    "category": "journal",
+    "categoryLabel": "Journals",
+    "year": 2020,
+    "title": "Enhancing the voltage stability of distribution network during PV ramping conditions with variable speed drive loads",
+    "authors": "S. Maharjan, D. S. Kumar, and A. M. Khambadkone",
+    "venue": "Applied Energy",
+    "topic": "pv",
+    "topicLabel": "Solar PV & stability",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper / PDF access",
+        "url": "https://doi.org/10.1016/j.apenergy.2020.114733"
+      }
+    ],
+    "citation": "S. Maharjan, D. S. Kumar, and A. M. Khambadkone · Applied Energy",
+    "bibtex": "@article{Maharjan_2020, title={Enhancing the voltage stability of distribution network during PV ramping conditions with variable speed drive loads}, volume={264}, ISSN={0306-2619}, url={http://dx.doi.org/10.1016/j.apenergy.2020.114733}, DOI={10.1016/j.apenergy.2020.114733}, journal={Applied Energy}, publisher={Elsevier BV}, author={Maharjan, Salish and Sampath Kumar, Dhivya and Khambadkone, Ashwin M.}, year={2020}, month=Apr, pages={114733} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "journal-2017-improved-sample-value-adjustment-for-synchrophasor-estimat-18",
+    "category": "journal",
+    "categoryLabel": "Journals",
+    "year": 2017,
+    "title": "Improved Sample Value Adjustment for Synchrophasor Estimation at Off-Nominal Power System Conditions",
+    "authors": "S. Maharjan, J. C.-H. Peng, J. E. Martinez, W. Xiao, P.-H. Huang, and J. L. Kirtley",
+    "venue": "IEEE Transactions on Power Delivery",
+    "topic": "other",
+    "topicLabel": "Buildings, PMUs & more",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper / PDF access",
+        "url": "https://doi.org/10.1109/tpwrd.2016.2586946"
+      }
+    ],
+    "citation": "S. Maharjan, J. C.-H. Peng, J. E. Martinez, W. Xiao, P.-H. Huang, and J. L. Kirtley · IEEE Transactions on Power Delivery",
+    "bibtex": "@article{Maharjan_2017, title={Improved Sample Value Adjustment for Synchrophasor Estimation at Off-Nominal Power System Conditions}, volume={32}, ISSN={1937-4208}, url={http://dx.doi.org/10.1109/tpwrd.2016.2586946}, DOI={10.1109/tpwrd.2016.2586946}, number={1}, journal={IEEE Transactions on Power Delivery}, publisher={Institute of Electrical and Electronics Engineers (IEEE)}, author={Maharjan, Salish and Peng, Jimmy C.-H. and Martinez, Jorge Elizondo and Xiao, Weidong and Huang, Po-Hsu and Kirtley, James L.}, year={2017}, month=Feb, pages={33–44} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "preprint-2026-sub-synchronous-control-interaction-risk-of-large-data-cen-1",
+    "category": "preprint",
+    "categoryLabel": "Preprints",
+    "year": 2026,
+    "title": "Sub-synchronous control interaction risk of large data center loads: A frequency-scan assessment with cross-model validation",
+    "authors": "S. Maharjan, J. Zheng, L.-A. Lee, M. Lwin, and Z. Wang",
+    "venue": "arXiv",
+    "topic": "large-loads",
+    "topicLabel": "Large loads & data centers",
+    "award": null,
+    "links": [
+      {
+        "label": "View preprint",
+        "url": "https://arxiv.org/abs/2611.17550"
+      },
+      {
+        "label": "Download PDF",
+        "url": "https://arxiv.org/pdf/2611.17550"
+      }
+    ],
+    "citation": "S. Maharjan, J. Zheng, L.-A. Lee, M. Lwin, and Z. Wang · arXiv",
+    "bibtex": "@misc{maharjan2026subsynchronouscontrolinteractionrisk,\n      title={Sub-Synchronous Control Interaction Risk of Large Data Center Loads: A Frequency-Scan Assessment with Cross-Model Validation}, \n      author={Salish Maharjan and Junyuan Zheng and Lung-An Lee and Min Lwin and Zhaoyu Wang},\n      year={2026},\n      eprint={2611.17550},\n      archivePrefix={arXiv},\n      primaryClass={eess.SY},\n      url={https://arxiv.org/abs/2611.17550}, \n}\n",
+    "bibtexSource": "arxiv"
+  },
+  {
+    "id": "preprint-2026-emt-modeling-and-coordinated-mode-transition-ride-through-2",
+    "category": "preprint",
+    "categoryLabel": "Preprints",
+    "year": 2026,
+    "title": "EMT modeling and coordinated mode-transition ride-through control of modern data centers",
+    "authors": "J. Zheng, S. Maharjan, M. Lwin, S. Roy, Z. Wang, W. Shi, F. Qiu, and R. Roychowdhury",
+    "venue": "arXiv",
+    "topic": "large-loads",
+    "topicLabel": "Large loads & data centers",
+    "award": null,
+    "links": [
+      {
+        "label": "View preprint",
+        "url": "https://arxiv.org/abs/2611.08614"
+      },
+      {
+        "label": "Download PDF",
+        "url": "https://arxiv.org/pdf/2611.08614"
+      }
+    ],
+    "citation": "J. Zheng, S. Maharjan, M. Lwin, S. Roy, Z. Wang, W. Shi, F. Qiu, and R. Roychowdhury · arXiv",
+    "bibtex": "@misc{zheng2026emtmodelingcoordinatedmodetransition,\n      title={EMT Modeling and Coordinated Mode-Transition Ride-Through Control of Modern Data Centers}, \n      author={Junyuan Zheng and Salish Maharjan and Min Lwin and Soummya Roy and Zhaoyu Wang and Wenlong Shi and Feng Qiu and Rajarshi Roychowdhury},\n      year={2026},\n      eprint={2611.08614},\n      archivePrefix={arXiv},\n      primaryClass={eess.SY},\n      url={https://arxiv.org/abs/2611.08614}, \n}\n",
+    "bibtexSource": "arxiv"
+  },
+  {
+    "id": "preprint-2026-synchronization-safe-dynamic-microgrid-formation-for-der-l-3",
+    "category": "preprint",
+    "categoryLabel": "Preprints",
+    "year": 2026,
+    "title": "Synchronization-Safe Dynamic Microgrid Formation for DER-Led Distribution System Restoration With Constraint-Aware Graph Learning",
+    "authors": "C. Bai, S. Maharjan, et al.",
+    "venue": "arXiv",
+    "topic": "restoration",
+    "topicLabel": "Black start & microgrids",
+    "award": null,
+    "links": [
+      {
+        "label": "View preprint",
+        "url": "https://arxiv.org/abs/2604.16705"
+      },
+      {
+        "label": "Download PDF",
+        "url": "https://arxiv.org/pdf/2604.16705"
+      }
+    ],
+    "citation": "C. Bai, S. Maharjan, et al. · arXiv",
+    "bibtex": "@misc{bai2026synchronizationsafedynamicmicrogridformation,\n      title={Synchronization-Safe Dynamic Microgrid Formation for DER-Led Distribution System Restoration With Constraint-Aware Graph Learning}, \n      author={Cong Bai and Salish Maharjan and Yunyi Li and Wenlong Shi and Zhaoyu Wang},\n      year={2026},\n      eprint={2604.16705},\n      archivePrefix={arXiv},\n      primaryClass={eess.SY},\n      url={https://arxiv.org/abs/2604.16705}, \n}\n",
+    "bibtexSource": "arxiv"
+  },
+  {
+    "id": "preprint-2025-model-predictive-black-start-for-dynamic-formation-of-der-4",
+    "category": "preprint",
+    "categoryLabel": "Preprints",
+    "year": 2025,
+    "title": "Model Predictive Black Start for Dynamic Formation of DER-Led Microgrids with Inrush Current Impacts",
+    "authors": "C. Bai, S. Maharjan, and Z. Wang",
+    "venue": "arXiv",
+    "topic": "restoration",
+    "topicLabel": "Black start & microgrids",
+    "award": null,
+    "links": [
+      {
+        "label": "View preprint",
+        "url": "https://arxiv.org/abs/2507.12569"
+      },
+      {
+        "label": "Download PDF",
+        "url": "https://arxiv.org/pdf/2507.12569"
+      }
+    ],
+    "citation": "C. Bai, S. Maharjan, and Z. Wang · arXiv",
+    "bibtex": "@misc{bai2025modelpredictiveblackstart,\n      title={Model Predictive Black Start for Dynamic Formation of DER-Led Microgrids with Inrush Current Impacts}, \n      author={Cong Bai and Salish Maharjan and Zhaoyu Wang},\n      year={2025},\n      eprint={2507.12569},\n      archivePrefix={arXiv},\n      primaryClass={eess.SY},\n      url={https://arxiv.org/abs/2507.12569}, \n}\n",
+    "bibtexSource": "arxiv"
+  },
+  {
+    "id": "preprint-2025-data-driven-quantification-and-visualization-of-resilience-5",
+    "category": "preprint",
+    "categoryLabel": "Preprints",
+    "year": 2025,
+    "title": "Data-driven quantification and visualization of resilience metrics of power distribution system",
+    "authors": "D. Wang, S. Maharjan, et al.",
+    "venue": "arXiv",
+    "topic": "resilience",
+    "topicLabel": "Resilience & planning",
+    "award": null,
+    "links": [
+      {
+        "label": "View preprint",
+        "url": "https://arxiv.org/abs/2508.12408"
+      },
+      {
+        "label": "Download PDF",
+        "url": "https://arxiv.org/pdf/2508.12408"
+      }
+    ],
+    "citation": "D. Wang, S. Maharjan, et al. · arXiv",
+    "bibtex": "@misc{wang2025datadrivenquantificationvisualizationresilience,\n      title={Data-driven quantification and visualization of resilience metrics of power distribution system}, \n      author={Dingwei Wang and Salish Maharjan and Junyuan Zheng and Liming Liu and Zhaoyu Wang},\n      year={2025},\n      eprint={2508.12408},\n      archivePrefix={arXiv},\n      primaryClass={eess.SY},\n      url={https://arxiv.org/abs/2508.12408}, \n}\n",
+    "bibtexSource": "arxiv"
+  },
+  {
+    "id": "preprint-2025-stochastic-black-start-resource-allocation-to-enable-dynam-6",
+    "category": "preprint",
+    "categoryLabel": "Preprints",
+    "year": 2025,
+    "title": "Stochastic Black Start Resource Allocation to Enable Dynamic Formation of Networked Microgrids and DER-aided Restoration",
+    "authors": "C. Bai, S. Maharjan, H. Wang, and Z. Wang",
+    "venue": "arXiv",
+    "topic": "restoration",
+    "topicLabel": "Black start & microgrids",
+    "award": null,
+    "links": [
+      {
+        "label": "View preprint",
+        "url": "https://arxiv.org/abs/2508.13306"
+      },
+      {
+        "label": "Download PDF",
+        "url": "https://arxiv.org/pdf/2508.13306"
+      }
+    ],
+    "citation": "C. Bai, S. Maharjan, H. Wang, and Z. Wang · arXiv",
+    "bibtex": "@misc{bai2025stochasticblackstartresource,\n      title={Stochastic Black Start Resource Allocation to Enable Dynamic Formation of Networked Microgrids and DER-aided Restoration}, \n      author={Cong Bai and Salish Maharjan and Han Wang and Zhaoyu Wang},\n      year={2025},\n      eprint={2508.13306},\n      archivePrefix={arXiv},\n      primaryClass={eess.SY},\n      url={https://arxiv.org/abs/2508.13306}, \n}\n",
+    "bibtexSource": "arxiv"
+  },
+  {
+    "id": "preprint-2025-grid-edge-intelligence-assisted-model-predictive-framework-7",
+    "category": "preprint",
+    "categoryLabel": "Preprints",
+    "year": 2025,
+    "title": "Grid Edge Intelligence-Assisted Model Predictive Framework for Black Start of Distribution Systems with Inverter-Based Resources",
+    "authors": "J. Zheng, S. Maharjan, and Z. Wang",
+    "venue": "arXiv",
+    "topic": "restoration",
+    "topicLabel": "Black start & microgrids",
+    "award": null,
+    "links": [
+      {
+        "label": "View preprint",
+        "url": "https://arxiv.org/abs/2508.12937"
+      },
+      {
+        "label": "Download PDF",
+        "url": "https://arxiv.org/pdf/2508.12937"
+      }
+    ],
+    "citation": "J. Zheng, S. Maharjan, and Z. Wang · arXiv",
+    "bibtex": "@misc{zheng2025gridedgeintelligenceassistedmodel,\n      title={Grid Edge Intelligence-Assisted Model Predictive Framework for Black Start of Distribution Systems with Inverter-Based Resources}, \n      author={Junyuan Zheng and Salish Maharjan and Zhaoyu Wang},\n      year={2025},\n      eprint={2508.12937},\n      archivePrefix={arXiv},\n      primaryClass={eess.SY},\n      url={https://arxiv.org/abs/2508.12937}, \n}\n",
+    "bibtexSource": "arxiv"
+  },
+  {
+    "id": "preprint-2024-ders-aided-blackstart-and-load-restoration-framework-for-d-8",
+    "category": "preprint",
+    "categoryLabel": "Preprints",
+    "year": 2024,
+    "title": "DERs-Aided Blackstart and Load Restoration Framework for Distribution Systems Considering Synchronization and Frequency Security Constraints",
+    "authors": "S. Maharjan, C. Bai, H. Wang, Y. Yao, F. Ding, and Z. Wang",
+    "venue": "arXiv",
+    "topic": "restoration",
+    "topicLabel": "Black start & microgrids",
+    "award": null,
+    "links": [
+      {
+        "label": "View preprint",
+        "url": "https://arxiv.org/abs/2411.06567"
+      },
+      {
+        "label": "Download PDF",
+        "url": "https://arxiv.org/pdf/2411.06567"
+      }
+    ],
+    "citation": "S. Maharjan, C. Bai, H. Wang, Y. Yao, F. Ding, and Z. Wang · arXiv",
+    "bibtex": "@misc{maharjan2024dersaidedblackstartloadrestoration,\n      title={DERs-Aided Blackstart and Load Restoration Framework for Distribution Systems Considering Synchronization and Frequency Security Constraints}, \n      author={Salish Maharjan and Cong Bai and Han Wang and Yiyun Yao and Fei Ding and Zhaoyu Wang},\n      year={2024},\n      eprint={2411.06567},\n      archivePrefix={arXiv},\n      primaryClass={eess.SY},\n      url={https://arxiv.org/abs/2411.06567}, \n}\n",
+    "bibtexSource": "arxiv"
+  },
+  {
+    "id": "preprint-2023-robust-model-predictive-techno-economic-control-of-active-9",
+    "category": "preprint",
+    "categoryLabel": "Preprints",
+    "year": 2023,
+    "title": "Robust Model Predictive Techno-Economic Control of Active Distribution Networks",
+    "authors": "S. Maharjan, P. Tiwari, R. Cheng, and Z. Wang",
+    "venue": "arXiv",
+    "topic": "voltage",
+    "topicLabel": "Voltage control & sensitivity",
+    "award": null,
+    "links": [
+      {
+        "label": "View preprint",
+        "url": "https://arxiv.org/abs/2305.03272"
+      },
+      {
+        "label": "Download PDF",
+        "url": "https://arxiv.org/pdf/2305.03272"
+      }
+    ],
+    "citation": "S. Maharjan, P. Tiwari, R. Cheng, and Z. Wang · arXiv",
+    "bibtex": "@misc{maharjan2023robustmodelpredictivetechnoeconomic,\n      title={Robust Model Predictive Techno-Economic Control of Active Distribution Networks}, \n      author={Salish Maharjan and Prashant Tiwari and Rui Cheng and Zhaoyu Wang},\n      year={2023},\n      eprint={2305.03272},\n      archivePrefix={arXiv},\n      primaryClass={eess.SY},\n      url={https://arxiv.org/abs/2305.03272}, \n}\n",
+    "bibtexSource": "arxiv"
+  },
+  {
+    "id": "preprint-2023-generalized-analytical-estimation-of-sensitivity-matrices-10",
+    "category": "preprint",
+    "categoryLabel": "Preprints",
+    "year": 2023,
+    "title": "Generalized Analytical Estimation of Sensitivity Matrices in Unbalanced Distribution Networks",
+    "authors": "S. Maharjan, R. Cheng, and Z. Wang",
+    "venue": "arXiv",
+    "topic": "voltage",
+    "topicLabel": "Voltage control & sensitivity",
+    "award": null,
+    "links": [
+      {
+        "label": "View preprint",
+        "url": "https://arxiv.org/abs/2304.09855"
+      },
+      {
+        "label": "Download PDF",
+        "url": "https://arxiv.org/pdf/2304.09855"
+      }
+    ],
+    "citation": "S. Maharjan, R. Cheng, and Z. Wang · arXiv",
+    "bibtex": "@misc{maharjan2023generalizedanalyticalestimationsensitivity,\n      title={Generalized Analytical Estimation of Sensitivity Matrices in Unbalanced Distribution Networks}, \n      author={Salish Maharjan and Rui Cheng and Zhaoyu Wang},\n      year={2023},\n      eprint={2304.09855},\n      archivePrefix={arXiv},\n      primaryClass={eess.SY},\n      doi={https://doi.org/10.1109/TPWRS.2024.3369615},\n      url={https://arxiv.org/abs/2304.09855}, \n}\n",
+    "bibtexSource": "arxiv"
+  },
+  {
+    "id": "preprint-2022-a-rules-integrated-model-predictive-control-based-approach-11",
+    "category": "preprint",
+    "categoryLabel": "Preprints",
+    "year": 2022,
+    "title": "A Rules Integrated Model Predictive Control Based Approach for Optimal Electricity Prosumption of Office Space",
+    "authors": "S. Maharjan, A. Trivedi, and D. Srinivasan",
+    "venue": "SSRN working paper",
+    "topic": "other",
+    "topicLabel": "Buildings, PMUs & more",
+    "award": null,
+    "links": [
+      {
+        "label": "View working paper",
+        "url": "https://doi.org/10.2139/ssrn.4065647"
+      }
+    ],
+    "citation": "S. Maharjan, A. Trivedi, and D. Srinivasan · SSRN working paper",
+    "bibtex": "@article{Maharjan_2022, title={A Rules Integrated Model Predictive Control Based Approach for Optimal Electricity Prosumption of Office Space}, ISSN={1556-5068}, url={http://dx.doi.org/10.2139/ssrn.4065647}, DOI={10.2139/ssrn.4065647}, journal={SSRN Electronic Journal}, publisher={Elsevier BV}, author={Maharjan, Salish and Trivedi, Anupam and Srinivasan, Dipti}, year={2022} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "preprint-2022-automatic-self-adaptive-local-voltage-control-under-limite-12",
+    "category": "preprint",
+    "categoryLabel": "Preprints",
+    "year": 2022,
+    "title": "Automatic Self-Adaptive Local Voltage Control Under Limited Reactive Power",
+    "authors": "R. Cheng, N. Shi, S. Maharjan, and Z. Wang",
+    "venue": "arXiv",
+    "topic": "voltage",
+    "topicLabel": "Voltage control & sensitivity",
+    "award": null,
+    "links": [
+      {
+        "label": "View preprint",
+        "url": "https://arxiv.org/abs/2206.09269"
+      },
+      {
+        "label": "Download PDF",
+        "url": "https://arxiv.org/pdf/2206.09269"
+      }
+    ],
+    "citation": "R. Cheng, N. Shi, S. Maharjan, and Z. Wang · arXiv",
+    "bibtex": "@misc{cheng2022automaticselfadaptivelocalvoltage,\n      title={Automatic Self-Adaptive Local Voltage Control Under Limited Reactive Power}, \n      author={Rui Cheng and Naihao Shi and Salish Maharjan and Zhaoyu Wang},\n      year={2022},\n      eprint={2206.09269},\n      archivePrefix={arXiv},\n      primaryClass={eess.SY},\n      url={https://arxiv.org/abs/2206.09269}, \n}\n",
+    "bibtexSource": "arxiv"
+  },
+  {
+    "id": "book_chapter-2025-enhancing-distribution-system-resilience-1",
+    "category": "book_chapter",
+    "categoryLabel": "Book chapter",
+    "year": 2025,
+    "title": "Enhancing Distribution System Resilience",
+    "authors": "Z. Wang, S. Maharjan, and J. Wang",
+    "venue": "Power Electronics and Power Systems",
+    "topic": "resilience",
+    "topicLabel": "Resilience & planning",
+    "award": null,
+    "links": [
+      {
+        "label": "View chapter",
+        "url": "https://doi.org/10.1007/978-3-031-73978-1_4"
+      }
+    ],
+    "citation": "Z. Wang, S. Maharjan, and J. Wang · Power Electronics and Power Systems",
+    "bibtex": "@inbook{Wang_2025, title={Enhancing Distribution System Resilience}, ISBN={9783031739781}, ISSN={2196-3193}, url={http://dx.doi.org/10.1007/978-3-031-73978-1_4}, DOI={10.1007/978-3-031-73978-1_4}, booktitle={Power Grid Resilience}, publisher={Springer Nature Switzerland}, author={Wang, Zhaoyu and Maharjan, Salish and Wang, Jianhui}, year={2025}, pages={109–151} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "conference-2026-unveiling-impacts-of-high-pv-and-ev-penetrations-on-conser-1",
+    "category": "conference",
+    "categoryLabel": "Conference publications",
+    "year": 2026,
+    "title": "Unveiling Impacts of High-PV and EV Penetrations on Conservation Voltage Reduction in Distribution Grids",
+    "authors": "J. Zheng, S. Maharjan, P. Neupane, B. Cui, and Z. Wang",
+    "venue": "IEEE PES General Meeting",
+    "topic": "voltage",
+    "topicLabel": "Voltage control & sensitivity",
+    "award": "2026 IEEE PESGM Best Paper Award",
+    "links": [
+      {
+        "label": "View paper",
+        "url": "https://doi.org/10.1109/pesgm58988.2026.11693382"
+      }
+    ],
+    "citation": "J. Zheng, S. Maharjan, P. Neupane, B. Cui, and Z. Wang · IEEE PES General Meeting",
+    "bibtex": "@inproceedings{Zheng_2026, title={Unveiling Impacts of High-PV and EV Penetrations on Conservation Voltage Reduction in Distribution Grids}, url={http://dx.doi.org/10.1109/pesgm58988.2026.11693382}, DOI={10.1109/pesgm58988.2026.11693382}, booktitle={2026 IEEE Power &amp; Energy Society General Meeting (PESGM)}, publisher={IEEE}, author={Zheng, Junyuan and Maharjan, Salish and Neupane, Puskar and Cui, Bai and Wang, Zhaoyu}, year={2026}, month=July, pages={1–5} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "conference-2025-dynamic-microgrids-based-blackstart-of-real-utility-feeder-2",
+    "category": "conference",
+    "categoryLabel": "Conference publications",
+    "year": 2025,
+    "title": "Dynamic Microgrids-based Blackstart of Real Utility Feeders Considering Demand Flexibility",
+    "authors": "C. Bai, S. Maharjan, Z. Wang, Y. Yao, F. Ding, and J. Wang",
+    "venue": "IEEE PES General Meeting",
+    "topic": "restoration",
+    "topicLabel": "Black start & microgrids",
+    "award": "2025 IEEE PESGM Best Paper Award",
+    "links": [
+      {
+        "label": "View paper",
+        "url": "https://doi.org/10.1109/pesgm52009.2025.11225360"
+      }
+    ],
+    "citation": "C. Bai, S. Maharjan, Z. Wang, Y. Yao, F. Ding, and J. Wang · IEEE PES General Meeting",
+    "bibtex": "@inproceedings{Bai_2025, title={Dynamic Microgrids-based Blackstart of Real Utility Feeders Considering Demand Flexibility}, url={http://dx.doi.org/10.1109/pesgm52009.2025.11225360}, DOI={10.1109/pesgm52009.2025.11225360}, booktitle={2025 IEEE Power &amp;amp; Energy Society General Meeting (PESGM)}, publisher={IEEE}, author={Bai, Cong and Maharjan, Salish and Wang, Zhaoyu and Yao, Yiyun and Ding, Fei and Wang, Jiyu}, year={2025}, month=July, pages={1–5} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "conference-2024-evaluating-the-impact-of-evs-and-heat-pumps-on-primary-sec-3",
+    "category": "conference",
+    "categoryLabel": "Conference publications",
+    "year": 2024,
+    "title": "Evaluating the Impact of EVs and Heat Pumps on Primary-Secondary Distribution Systems Using Real-World Data",
+    "authors": "P. Lama, S. Maharjan, A. Kimber, and Z. Wang",
+    "venue": "North American Power Symposium",
+    "topic": "resilience",
+    "topicLabel": "Resilience & planning",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper",
+        "url": "https://doi.org/10.1109/naps61145.2024.10741826"
+      }
+    ],
+    "citation": "P. Lama, S. Maharjan, A. Kimber, and Z. Wang · North American Power Symposium",
+    "bibtex": "@inproceedings{Lama_2024, title={Evaluating the Impact of EVs and Heat Pumps on Primary-Secondary Distribution Systems Using Real-World Data}, url={http://dx.doi.org/10.1109/naps61145.2024.10741826}, DOI={10.1109/naps61145.2024.10741826}, booktitle={2024 56th North American Power Symposium (NAPS)}, publisher={IEEE}, author={Lama, Priyanka and Maharjan, Salish and Kimber, Anne and Wang, Zhaoyu}, year={2024}, month=Oct, pages={1–6} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "conference-2023-assessment-of-voltage-balancing-in-distribution-networks-w-4",
+    "category": "conference",
+    "categoryLabel": "Conference publications",
+    "year": 2023,
+    "title": "Assessment of Voltage Balancing in Distribution Networks with Utility-Scale and Behind-the-Meter PVs Considering Service Transformers",
+    "authors": "P. Tiwari, S. Maharjan, P. Lama, and Z. Wang",
+    "venue": "North American Power Symposium",
+    "topic": "voltage",
+    "topicLabel": "Voltage control & sensitivity",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper",
+        "url": "https://doi.org/10.1109/naps58826.2023.10318570"
+      }
+    ],
+    "citation": "P. Tiwari, S. Maharjan, P. Lama, and Z. Wang · North American Power Symposium",
+    "bibtex": "@inproceedings{Tiwari_2023, title={Assessment of Voltage Balancing in Distribution Networks with Utility-Scale and Behind-the-Meter PVs Considering Service Transformers}, url={http://dx.doi.org/10.1109/naps58826.2023.10318570}, DOI={10.1109/naps58826.2023.10318570}, booktitle={2023 North American Power Symposium (NAPS)}, publisher={IEEE}, author={Tiwari, Prashant and Maharjan, Salish and Lama, Priyanka and Wang, Zhaoyu}, year={2023}, month=Oct, pages={1–6} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "conference-2023-robust-model-predictive-techno-economic-control-of-active-5",
+    "category": "conference",
+    "categoryLabel": "Conference publications",
+    "year": 2023,
+    "title": "Robust Model Predictive Techno-Economic Control of Active Distribution Networks",
+    "authors": "S. Maharjan, P. Tiwari, R. Cheng, and Z. Wang",
+    "venue": "IEEE PES General Meeting",
+    "topic": "voltage",
+    "topicLabel": "Voltage control & sensitivity",
+    "award": "2023 IEEE PESGM Best Paper Award",
+    "links": [
+      {
+        "label": "View conference paper",
+        "url": "https://doi.org/10.1109/pesgm52003.2023.10252965"
+      }
+    ],
+    "citation": "S. Maharjan, P. Tiwari, R. Cheng, and Z. Wang · IEEE PES General Meeting",
+    "bibtex": "@inproceedings{Maharjan_2023, title={Robust Model Predictive Techno-Economic Control of Active Distribution Networks}, url={http://dx.doi.org/10.1109/pesgm52003.2023.10252965}, DOI={10.1109/pesgm52003.2023.10252965}, booktitle={2023 IEEE Power &amp; Energy Society General Meeting (PESGM)}, publisher={IEEE}, author={Maharjan, Salish and Tiwari, Prashant and Cheng, Rui and Wang, Zhaoyu}, year={2023}, month=July, pages={1–5} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "conference-2023-siamese-convolutional-neural-network-based-anomaly-detecti-6",
+    "category": "conference",
+    "categoryLabel": "Conference publications",
+    "year": 2023,
+    "title": "Siamese Convolutional Neural Network-Based Anomaly Detection for Distributed PV Inverter",
+    "authors": "L. Liu, N. Shi, S. Maharjan, and Z. Wang",
+    "venue": "IEEE PES General Meeting",
+    "topic": "pv",
+    "topicLabel": "Solar PV & stability",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper",
+        "url": "https://doi.org/10.1109/pesgm52003.2023.10252475"
+      }
+    ],
+    "citation": "L. Liu, N. Shi, S. Maharjan, and Z. Wang · IEEE PES General Meeting",
+    "bibtex": "@inproceedings{Liu_2023, title={Siamese Convolutional Neural Network-Based Anomaly Detection for Distributed PV Inverter}, url={http://dx.doi.org/10.1109/pesgm52003.2023.10252475}, DOI={10.1109/pesgm52003.2023.10252475}, booktitle={2023 IEEE Power &amp; Energy Society General Meeting (PESGM)}, publisher={IEEE}, author={Liu, Liming and Shi, Naihao and Maharjan, Salish and Wang, Zhaoyu}, year={2023}, month=July, pages={1–5} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "conference-2022-solar-pv-siting-impacts-on-annual-load-interruption-cost-d-7",
+    "category": "conference",
+    "categoryLabel": "Conference publications",
+    "year": 2022,
+    "title": "Solar PV Siting Impacts on Annual Load Interruption Cost Due to Voltage Sags in Industry",
+    "authors": "R. Bhujade, J. Saha, S. Maharjan, et al.",
+    "venue": "IEEE PEDES",
+    "topic": "pv",
+    "topicLabel": "Solar PV & stability",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper",
+        "url": "https://doi.org/10.1109/pedes56012.2022.10080316"
+      }
+    ],
+    "citation": "R. Bhujade, J. Saha, S. Maharjan, et al. · IEEE PEDES",
+    "bibtex": "@inproceedings{Bhujade_2022, title={Solar PV Siting Impacts on Annual Load Interruption Cost Due to Voltage Sags in Industry}, url={http://dx.doi.org/10.1109/pedes56012.2022.10080316}, DOI={10.1109/pedes56012.2022.10080316}, booktitle={2022 IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)}, publisher={IEEE}, author={Bhujade, Rahul and Saha, Jaydeep and Maharjan, Salish and Khambadkone, Ashwin and Srinivasan, Dipti and Sundararajan, Prasanth}, year={2022}, month=Dec, pages={1–6} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "conference-2019-positive-sequence-modeling-of-ac-drive-systems-with-power-8",
+    "category": "conference",
+    "categoryLabel": "Conference publications",
+    "year": 2019,
+    "title": "Positive Sequence Modeling of AC Drive Systems with Power Interruption Ride-Through Capability in DigSILENT",
+    "authors": "S. Maharjan, A. M. Khambadkone, and R. S. Bhujade",
+    "venue": "IEEE ISGT Asia",
+    "topic": "pv",
+    "topicLabel": "Solar PV & stability",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper",
+        "url": "https://doi.org/10.1109/isgt-asia.2019.8880907"
+      }
+    ],
+    "citation": "S. Maharjan, A. M. Khambadkone, and R. S. Bhujade · IEEE ISGT Asia",
+    "bibtex": "@inproceedings{Maharjan_2019, title={Positive Sequence Modeling of AC Drive Systems with Power Interruption Ride-Through Capability in DigSILENT}, url={http://dx.doi.org/10.1109/isgt-asia.2019.8880907}, DOI={10.1109/isgt-asia.2019.8880907}, booktitle={2019 IEEE Innovative Smart Grid Technologies - Asia (ISGT Asia)}, publisher={IEEE}, author={Maharjan, Salish and Khambadkone, Ashwin M. and Bhujade, Rahul}, year={2019}, month=May, pages={4014–4018} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "conference-2019-integration-of-centralized-and-local-voltage-control-schem-9",
+    "category": "conference",
+    "categoryLabel": "Conference publications",
+    "year": 2019,
+    "title": "Integration of Centralized and Local Voltage Control Scheme in Distribution Network to Reduce the Operation of Mechanically Switched Devices",
+    "authors": "S. Maharjan, A. M. Khambadkone, and J. C.-H. Peng",
+    "venue": "IEEE PowerTech",
+    "topic": "voltage",
+    "topicLabel": "Voltage control & sensitivity",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper",
+        "url": "https://doi.org/10.1109/ptc.2019.8810706"
+      }
+    ],
+    "citation": "S. Maharjan, A. M. Khambadkone, and J. C.-H. Peng · IEEE PowerTech",
+    "bibtex": "@inproceedings{Maharjan_2019, title={Integration of Centralized and Local Voltage Control Scheme in Distribution Network to Reduce the Operation of Mechanically Switched Devices}, url={http://dx.doi.org/10.1109/ptc.2019.8810706}, DOI={10.1109/ptc.2019.8810706}, booktitle={2019 IEEE Milan PowerTech}, publisher={IEEE}, author={Maharjan, Salish and Khambadkone, Ashwin M. and Peng, Jimmy C.-H.}, year={2019}, month=June, pages={1–6} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "conference-2018-probing-the-impact-of-reduced-dc-capacitor-size-in-variabl-10",
+    "category": "conference",
+    "categoryLabel": "Conference publications",
+    "year": 2018,
+    "title": "Probing the Impact of Reduced DC Capacitor Size in Variable Speed Drive Loads on Voltage Stability of the Distribution Network at High PV Penetration",
+    "authors": "S. Maharjan, A. M. Khambadkone, and J.-X. Xu",
+    "venue": "IEEE ISGT Asia",
+    "topic": "pv",
+    "topicLabel": "Solar PV & stability",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper",
+        "url": "https://doi.org/10.1109/isgt-asia.2018.8467950"
+      }
+    ],
+    "citation": "S. Maharjan, A. M. Khambadkone, and J.-X. Xu · IEEE ISGT Asia",
+    "bibtex": "@inproceedings{Maharjan_2018, title={Probing the Impact of Reduced DC Capacitor Size in Variable Speed Drive Loads on Voltage Stability of the Distribution Network at High PV Penetration}, url={http://dx.doi.org/10.1109/isgt-asia.2018.8467950}, DOI={10.1109/isgt-asia.2018.8467950}, booktitle={2018 IEEE Innovative Smart Grid Technologies - Asia (ISGT Asia)}, publisher={IEEE}, author={Maharjan, Salish and Khambadkone, Ashwin M. and Xu, Jian-Xin}, year={2018}, month=May, pages={220–225} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "conference-2018-optimal-operation-and-sizing-of-energy-storage-system-for-11",
+    "category": "conference",
+    "categoryLabel": "Conference publications",
+    "year": 2018,
+    "title": "Optimal Operation and Sizing of Energy Storage System for a Ship Electrical Power System",
+    "authors": "R. S. Bhujade, A. M. Khambadkone, S. Maharjan, and Z. Mohzani",
+    "venue": "IEEE ESARS-ITEC",
+    "topic": "other",
+    "topicLabel": "Buildings, PMUs & more",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper",
+        "url": "https://doi.org/10.1109/esars-itec.2018.8607772"
+      }
+    ],
+    "citation": "R. S. Bhujade, A. M. Khambadkone, S. Maharjan, and Z. Mohzani · IEEE ESARS-ITEC",
+    "bibtex": "@inproceedings{Bhujade_2018, title={Optimal Operation and Sizing of Energy Storage System for a Ship Electrical Power System}, url={http://dx.doi.org/10.1109/esars-itec.2018.8607772}, DOI={10.1109/esars-itec.2018.8607772}, booktitle={2018 IEEE International Conference on Electrical Systems for Aircraft, Railway, Ship Propulsion and Road Vehicles &amp; International Transportation Electrification Conference (ESARS-ITEC)}, publisher={IEEE}, author={Bhujade, Rahul and Khambadkone, Ashwin M. and Maharjan, Salish and Mohzani, Zaki}, year={2018}, month=Nov, pages={1–6} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "conference-2015-improved-deterministic-real-time-estimation-of-maximum-pow-12",
+    "category": "conference",
+    "categoryLabel": "Conference publications",
+    "year": 2015,
+    "title": "Improved deterministic real-time estimation of Maximum Power Point in photovoltaic power systems",
+    "authors": "S. Maharjan, J. C.-H. Peng, and W. Xiao",
+    "venue": "IEEE GCC Conference & Exhibition",
+    "topic": "pv",
+    "topicLabel": "Solar PV & stability",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper",
+        "url": "https://doi.org/10.1109/ieeegcc.2015.7060077"
+      }
+    ],
+    "citation": "S. Maharjan, J. C.-H. Peng, and W. Xiao · IEEE GCC Conference & Exhibition",
+    "bibtex": "@inproceedings{Maharjan_2015, title={Improved deterministic real-time estimation of Maximum Power Point in photovoltaic power systems}, url={http://dx.doi.org/10.1109/ieeegcc.2015.7060077}, DOI={10.1109/ieeegcc.2015.7060077}, booktitle={2015 IEEE 8th GCC Conference &amp; Exhibition}, publisher={IEEE}, author={Maharjan, Salish and Peng, Jimmy C. H. and Xiao, Weidong}, year={2015}, month=Feb, pages={1–6} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "conference-2015-analysis-of-damping-oscillation-using-discrete-control-sig-13",
+    "category": "conference",
+    "categoryLabel": "Conference publications",
+    "year": 2015,
+    "title": "Analysis of damping oscillation using discrete control signals from Phasor Measurement Unit (PMU)",
+    "authors": "C.-L. Chang and S. Maharjan",
+    "venue": "North American Power Symposium",
+    "topic": "other",
+    "topicLabel": "Buildings, PMUs & more",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper",
+        "url": "https://doi.org/10.1109/naps.2015.7335198"
+      }
+    ],
+    "citation": "C.-L. Chang and S. Maharjan · North American Power Symposium",
+    "bibtex": "@inproceedings{Chih_Lun_Chang_2015, title={Analysis of damping oscillation using discrete control signals from Phasor Measurement Unit (PMU)}, url={http://dx.doi.org/10.1109/naps.2015.7335198}, DOI={10.1109/naps.2015.7335198}, booktitle={2015 North American Power Symposium (NAPS)}, publisher={IEEE}, author={Chih-Lun Chang and Maharjan, Salish}, year={2015}, month=Oct, pages={1–5} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "conference-2015-improved-off-nominal-operation-of-phasor-measurement-units-14",
+    "category": "conference",
+    "categoryLabel": "Conference publications",
+    "year": 2015,
+    "title": "Improved off-nominal operation of phasor measurement units using discrete Fourier transformation",
+    "authors": "S. Maharjan, J. C.-H. Peng, and J. Elizondo Martinez",
+    "venue": "IEEE PECI",
+    "topic": "other",
+    "topicLabel": "Buildings, PMUs & more",
+    "award": null,
+    "links": [
+      {
+        "label": "View paper",
+        "url": "https://doi.org/10.1109/peci.2015.7064887"
+      }
+    ],
+    "citation": "S. Maharjan, J. C.-H. Peng, and J. Elizondo Martinez · IEEE PECI",
+    "bibtex": "@inproceedings{Maharjan_2015, title={Improved off-nominal operation of phasor measurement units using discrete fourier transformation}, url={http://dx.doi.org/10.1109/peci.2015.7064887}, DOI={10.1109/peci.2015.7064887}, booktitle={2015 IEEE Power and Energy Conference at Illinois (PECI)}, publisher={IEEE}, author={Maharjan, Salish and Peng, Jimmy C. H. and Martinez, Jorge Elizondo}, year={2015}, month=Feb, pages={1–5} }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "thesis_report-2025-optimal-operation-and-impact-assessment-of-distributed-win-1",
+    "category": "thesis_report",
+    "categoryLabel": "Theses & reports",
+    "year": 2025,
+    "title": "Optimal Operation and Impact Assessment of Distributed Wind for Improving Efficiency and Resilience of Rural Electricity Systems",
+    "authors": "Z. Wang, S. Maharjan, et al.",
+    "venue": "U.S. Department of Energy technical report",
+    "topic": "resilience",
+    "topicLabel": "Resilience & planning",
+    "award": null,
+    "links": [
+      {
+        "label": "View report",
+        "url": "https://doi.org/10.2172/2557437"
+      }
+    ],
+    "citation": "Z. Wang, S. Maharjan, et al. · U.S. Department of Energy technical report",
+    "bibtex": "@book{Wang_2025, title={Optimal Operation and Impact Assessment of Distributed Wind for Improving Efficiency and Resilience of Rural Electricity Systems}, url={http://dx.doi.org/10.2172/2557437}, DOI={10.2172/2557437}, institution={Office of Scientific and Technical Information (OSTI)}, author={Wang, Zhaoyu and Maharjan, Salish}, year={2025}, month=Apr }\n",
+    "bibtexSource": "doi"
+  },
+  {
+    "id": "thesis_report-2020-analysis-and-predictive-control-of-power-distribution-syst-2",
+    "category": "thesis_report",
+    "categoryLabel": "Theses & reports",
+    "year": 2020,
+    "title": "Analysis and Predictive Control of Power Distribution Systems with High Penetration of PV Resources",
+    "authors": "Ph.D. thesis",
+    "venue": "National University of Singapore",
+    "topic": "pv",
+    "topicLabel": "Solar PV & stability",
+    "award": null,
+    "links": [
+      {
+        "label": "View thesis",
+        "url": "https://scholarbank.nus.edu.sg/handle/10635/217178"
+      }
+    ],
+    "citation": "Ph.D. thesis · National University of Singapore · 2015–2020",
+    "bibtex": "@misc{thesisreport2020analysisandpredictivecontrolofpowerdistributionsyst2,\n  title = {Analysis and Predictive Control of Power Distribution Systems with High Penetration of PV Resources},\n  year = {2020},\n  institution = {National University of Singapore},\n  note = {2015–2020}\n}\n",
+    "bibtexSource": "minimal",
+    "citationNote": "2015–2020"
+  },
+  {
+    "id": "thesis_report-2015-improving-synchro-phasor-estimation-at-off-nominal-power-s-3",
+    "category": "thesis_report",
+    "categoryLabel": "Theses & reports",
+    "year": 2015,
+    "title": "Improving Synchro-phasor Estimation at Off-Nominal Power System Conditions",
+    "authors": "M.Sc. thesis",
+    "venue": "Masdar Institute / Massachusetts Institute of Technology",
+    "topic": "other",
+    "topicLabel": "Buildings, PMUs & more",
+    "award": null,
+    "links": [
+      {
+        "label": "Download thesis PDF",
+        "url": "https://khazna.ku.ac.ae/ws/portalfiles/portal/19106343/Improving-Synchrophasor-Estimation-At-Off-Nominal-Power-System-Conditions-Using-Discrete-Fourier-Transformations.pdf"
+      }
+    ],
+    "citation": "M.Sc. thesis · Masdar Institute / Massachusetts Institute of Technology · 2013–2015",
+    "bibtex": "@misc{thesisreport2015improvingsynchrophasorestimationatoffnominalpowers3,\n  title = {Improving Synchro-phasor Estimation at Off-Nominal Power System Conditions},\n  year = {2015},\n  institution = {Masdar Institute / Massachusetts Institute of Technology},\n  note = {2013–2015}\n}\n",
+    "bibtexSource": "minimal",
+    "citationNote": "2013–2015"
+  },
+  {
+    "id": "thesis_report-2010-dual-axis-solar-tracker-design-and-implementation-4",
+    "category": "thesis_report",
+    "categoryLabel": "Theses & reports",
+    "year": 2010,
+    "title": "Dual Axis Solar Tracker: Design and Implementation",
+    "authors": "B.E. project report",
+    "venue": "Tribhuvan University",
+    "topic": "pv",
+    "topicLabel": "Solar PV & stability",
+    "award": null,
+    "links": [
+      {
+        "label": "View project report",
+        "url": "https://www.researchgate.net/publication/305211920_Dual_Axis_Solar_Tracker_Design_and_Implementation"
+      }
+    ],
+    "citation": "B.E. project report · Tribhuvan University",
+    "bibtex": "@misc{thesisreport2010dualaxissolartrackerdesignandimplementation4,\n  title = {Dual Axis Solar Tracker: Design and Implementation},\n  year = {2010},\n  institution = {Tribhuvan University}\n}\n",
+    "bibtexSource": "minimal"
+  }
+]
