@@ -1,4 +1,6 @@
 (function () {
+  var scriptUrl = document.currentScript ? document.currentScript.src : document.baseURI;
+  var publicationsUrl = new URL('data/publications.json', scriptUrl);
   var controls = document.querySelector('.publication-controls');
   var list = document.querySelector('#publication-list');
   if (!controls || !list) return;
@@ -28,6 +30,7 @@
   var publications = [];
   var selectedTopics = new Set();
   var topics = [];
+  var filtersBound = false;
 
   function makeElement(tag, className, text) {
     var element = document.createElement(tag);
@@ -198,6 +201,13 @@
   function populateFilters() {
     var categories = [];
     var years = [];
+    var categoryOption = makeElement('option', '', 'All categories');
+    categoryOption.value = '';
+    categorySelect.replaceChildren(categoryOption);
+    var yearOption = makeElement('option', '', 'All years');
+    yearOption.value = '';
+    yearSelect.replaceChildren(yearOption);
+
     publications.forEach(function (publication) {
       if (!categories.some(function (category) { return category.id === publication.category; })) {
         categories.push({ id: publication.category, label: publication.categoryLabel });
@@ -227,27 +237,58 @@
     });
   }
 
+  function showLoading() {
+    list.hidden = false;
+    list.classList.remove('publication-load-error');
+    list.removeAttribute('role');
+    list.setAttribute('aria-busy', 'true');
+    list.replaceChildren(makeElement('p', '', 'Loading publication data...'));
+    controls.hidden = true;
+    stats.hidden = true;
+  }
+
+  function showLoadError(error) {
+    console.error('Unable to load publication data.', error);
+    var message = makeElement('p', '', 'The publication list could not be loaded.');
+    var retry = makeElement('button', 'copy-bibtex', 'Retry loading publications');
+    retry.type = 'button';
+    retry.addEventListener('click', initialize);
+    var scholar = makeElement('a', '', 'View Google Scholar profile');
+    scholar.href = 'https://scholar.google.com/citations?user=fk9ndhAAAAAJ&hl=en';
+    scholar.target = '_blank';
+    scholar.rel = 'noopener noreferrer';
+    list.replaceChildren(message, retry, scholar);
+    list.hidden = false;
+    list.classList.add('publication-load-error');
+    list.setAttribute('role', 'alert');
+    list.removeAttribute('aria-busy');
+  }
+
   async function initialize() {
+    showLoading();
     try {
-      var response = await fetch('data/publications.json');
+      var response = await fetch(publicationsUrl);
       if (!response.ok) throw new Error('Request failed with status ' + response.status);
       publications = await response.json();
       if (!Array.isArray(publications)) throw new Error('Publication data must be a JSON array.');
+      var invalidCategory = publications.find(function (publication) {
+        return !publication || !sectionIds[publication.category];
+      });
+      if (invalidCategory) throw new Error('Publication data contains an unknown category.');
       populateFilters();
       renderStats();
-      search.addEventListener('input', update);
-      categorySelect.addEventListener('change', update);
-      yearSelect.addEventListener('change', update);
+      if (!filtersBound) {
+        search.addEventListener('input', update);
+        categorySelect.addEventListener('change', update);
+        yearSelect.addEventListener('change', update);
+        filtersBound = true;
+      }
       controls.hidden = false;
       stats.hidden = false;
       update();
       list.removeAttribute('aria-busy');
     } catch (error) {
-      console.error('Unable to load publication data.', error);
-      list.classList.add('publication-load-error');
-      list.setAttribute('role', 'alert');
-      list.removeAttribute('aria-busy');
-      list.textContent = 'Publication data could not be loaded. Please reload the page or try again later.';
+      showLoadError(error);
     }
   }
 
