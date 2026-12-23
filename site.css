@@ -214,6 +214,20 @@ h3 { margin: 0; font: 600 22px/1.2 var(--serif); }
 .empty-results { padding: 24px 0; color: var(--muted); }
 .publication-load-error { padding: 18px; border-left: 2px solid var(--orange); color: var(--ink); }
 
+.community-section { margin-top: 40px; }
+.community-section > .section-label { margin-bottom: 12px; }
+.community-feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 320px); gap: 30px; align-items: start; padding-top: 20px; border-top: 1px solid var(--line); }
+.community-copy h2 { margin-bottom: 16px; font-size: 27px; }
+.community-copy p { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
+.community-photo { margin: 0; }
+.community-photo img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.community-photo figcaption { margin-top: 7px; color: var(--muted); font: 10px/1.5 var(--mono); }
+
+@media (max-width: 1000px) {
+  .community-feature { grid-template-columns: 1fr; }
+  .community-photo { width: min(100%, 380px); }
+}
+
 @media (max-width: 800px) {
   .home-intro { grid-template-columns: minmax(0, 1fr) 125px; gap: 20px; }
   .home-headshot { width: 125px; }

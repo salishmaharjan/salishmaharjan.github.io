@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23
+
+- Added a Beyond Work page featuring volunteering at a regional FIRST LEGO League Challenge Tournament.
+- Added the event photo and linked the page from the site navigation.
+
 ## 2026-12-19
 
 - Moved the publication catalog into `data/publications.json` and added stored BibTeX records from DOI/arXiv sources where available.
